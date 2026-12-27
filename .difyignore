@@ -1,0 +1,14 @@
+# Files that are not needed when the plugin runs are left out of the package.
+.git/
+.gitignore
+.github/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.DS_Store
+*.difypkg

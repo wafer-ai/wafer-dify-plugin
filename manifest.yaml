@@ -1,0 +1,44 @@
+version: 0.0.1
+type: plugin
+author: wafer
+name: wafer
+label:
+  en_US: Wafer
+description:
+  en_US: Open-weight chat models served by Wafer through its OpenAI-compatible Chat Completions API.
+icon: mark.svg
+icon_dark: mark.svg
+tags:
+  - other
+created_at: "2026-12-27T00:00:00Z"
+privacy: PRIVACY.md
+repo: https://github.com/wafer-ai/wafer-dify-plugin
+contact: support@wafer.ai
+verified: false
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+      text_embedding: false
+      rerank: false
+      tts: false
+      speech2text: false
+      moderation: false
+network:
+  domains:
+    - pass.wafer.ai
+plugins:
+  models:
+    - provider/wafer.yaml
+meta:
+  version: 0.0.1
+  minimum_dify_version: "1.0.0"
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main

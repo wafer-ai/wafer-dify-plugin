@@ -1,0 +1,41 @@
+provider: wafer
+label:
+  en_US: Wafer
+description:
+  en_US: Open-weight chat models served by Wafer through its OpenAI-compatible Chat Completions API.
+icon_small:
+  en_US: mark.svg
+icon_small_dark:
+  en_US: mark.svg
+icon_large:
+  en_US: mark.svg
+icon_large_dark:
+  en_US: mark.svg
+help:
+  title:
+    en_US: Get your API key from Wafer
+  url:
+    en_US: https://app.wafer.ai
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Wafer API key
+models:
+  llm:
+    position: models/llm/_position.yaml
+    predefined:
+      - models/llm/*.yaml
+extra:
+  python:
+    provider_source: provider/wafer.py
+    model_sources:
+      - models/llm/llm.py

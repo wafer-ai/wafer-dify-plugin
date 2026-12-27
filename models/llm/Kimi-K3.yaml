@@ -1,0 +1,51 @@
+model: "Kimi-K3"
+label:
+  en_US: "Kimi-K3"
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - vision
+  - structured-output
+model_properties:
+  mode: chat
+  context_size: 1048576
+parameter_rules:
+  - name: temperature
+    use_template: temperature
+  - name: top_p
+    use_template: top_p
+  - name: presence_penalty
+    use_template: presence_penalty
+  - name: frequency_penalty
+    use_template: frequency_penalty
+  - name: max_tokens
+    use_template: max_tokens
+    default: 4096
+    min: 1
+    max: 131072
+  - name: reasoning_effort
+    label:
+      en_US: Reasoning Effort
+    type: string
+    required: false
+    options:
+      - "none"
+      - "high"
+      - "max"
+    help:
+      en_US: How much the model reasons before it answers. When this is not set, the model's default applies.
+  - name: response_format
+    label:
+      en_US: Response Format
+    type: string
+    required: false
+    options:
+      - "json_object"
+      - "json_schema"
+    help:
+      en_US: Leave unset for plain text. json_object returns a JSON object. json_schema returns JSON that follows the JSON Schema parameter.
+  - name: json_schema
+    use_template: json_schema
