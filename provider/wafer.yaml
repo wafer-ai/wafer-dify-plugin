@@ -4,13 +4,13 @@ label:
 description:
   en_US: Open-weight chat models served by Wafer through its OpenAI-compatible Chat Completions API.
 icon_small:
-  en_US: mark.svg
+  en_US: wafer-symbol-black.svg
 icon_small_dark:
-  en_US: mark.svg
+  en_US: wafer-symbol-white.svg
 icon_large:
-  en_US: mark.svg
+  en_US: wafer-symbol-black.svg
 icon_large_dark:
-  en_US: mark.svg
+  en_US: wafer-symbol-white.svg
 help:
   title:
     en_US: Get your API key from Wafer
